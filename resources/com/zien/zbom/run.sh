@@ -64,7 +64,7 @@ case "$ptype" in
   *) ptype_label="${ptype:--}" ;;
 esac
 report=""
-[ -n "$pid" ] && report="${ZBOM_WEB_URL:-$U}/project/${pid}/summary"
+[ -n "$pid" ] && report="${ZBOM_WEB_URL:-$U}/inspection/${pid}/summary"
 
 # 빌드 리포트(콘솔)
 echo "=================== Z-BOM SBOM 진단 결과 · ${STATUS} ==================="
