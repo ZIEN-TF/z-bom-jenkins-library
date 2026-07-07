@@ -118,7 +118,7 @@ def call(Map args = [:]) {
 | type | ${env.ZBOM_TYPE} |
 | components | SBOM ${sbom} / HBOM ${hbom} |
 | vulnerabilities | Critical ${critical} / High ${high} / Medium ${medium} / Low ${low} (total ${total}) |
-${projectId ? "\nReport: ${reportBase.replaceAll('/+$', '')}/project/${projectId}/summary\n" : ''}"""
+${projectId ? "\nReport: ${reportBase.replaceAll('/+$', '')}/inspection/${projectId}/summary\n" : ''}"""
 
             if (status == 'FAILED') {
                 error 'z-bom: analysis failed'
